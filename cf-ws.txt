@@ -1,1 +1,0 @@
-vless://d0a00ef3-4f19-4f1e-82f8-7618befec5a7@ws.zjyyy.top:443?encryption=none&security=tls&sni=ws.zjyyy.top&type=ws&host=ws.zjyyy.top&path=%2Fws#CF-WS
